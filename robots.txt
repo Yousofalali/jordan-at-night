@@ -1,0 +1,5 @@
+# Jordan at Night — public film catalogue
+User-agent: *
+Allow: /
+
+Sitemap: https://yousofalali.github.io/jordan-at-night/sitemap.xml

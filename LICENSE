@@ -1,0 +1,61 @@
+Jordan at Night — 78 films
+Copyright (c) 2026 SteadyWrk. All rights reserved.
+
+This repository has two parts, licensed differently.
+
+--------------------------------------------------------------------------------
+1. SITE CODE — MIT License
+--------------------------------------------------------------------------------
+Applies to the HTML, CSS and JavaScript that make up the catalogue and the
+one-pager (index.html, one-pager.html, assets/css/, assets/js/).
+
+MIT License
+
+Copyright (c) 2026 SteadyWrk
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+2. CONTENT — © 2026 SteadyWrk, available to license
+--------------------------------------------------------------------------------
+Applies to, but is not limited to: the 78 films and their master files; the
+web previews in media/clips/; the posters in media/thumbs/; the trailer in
+media/trailer-jordan-at-night-*.mp4; the stills in media/stills/; the music;
+the catalogue data in data/; the one-pager and its PDF; and the texts and
+design of this repository.
+
+These materials are published here for viewing and evaluation. No licence to
+reuse, republish, redistribute, edit, broadcast, train on, or commercially
+exploit them is granted by their presence in this public repository, except
+for personal viewing and sharing of this page's links. Licensing of the film
+library, presenting sponsorship, town and business films, and broadcast
+sponsorship is available — write to press@steadywrk.app.
+
+Third-party data, imagery and fonts remain under their own licences, as set
+out in CREDITS.md. The required credits must be carried forward with any use.
+
+--------------------------------------------------------------------------------
+3. FONTS — SIL Open Font License 1.1
+--------------------------------------------------------------------------------
+The self-hosted font files in assets/fonts/ (Cormorant Garamond, Manrope,
+Noto Kufi Arabic, IBM Plex Sans Arabic) are distributed under the SIL Open
+Font License 1.1. See https://openfontlicense.org/ for the licence text.
+
+This one-pager and repository are a proposal, not a signed offer. Commercial
+terms are subject to a written agreement.

@@ -1,0 +1,36 @@
+# Jordan at Night — 78 films from above
+
+> SteadyWrk's public film catalogue: 78 finished, sound-on vertical films (1080 × 1920, 60 fps, about 24 seconds each), one for each Jordanian town and district in the collection. The page is the playable showcase, with a 34.6-second trailer and a sponsor & buyer one-pager. Made in Aqaba, Jordan.
+
+The 78 films are the same 78 in the catalogue. The 1080 × 1920 masters stay in the production archive (2.66 GB) and are delivered on licence or request; the repository holds web previews, posters, the trailer and the film list with SHA-256 hashes.
+
+## Pages
+
+- [Catalogue](https://yousofalali.github.io/jordan-at-night/): all 78 films, the 34.6-second trailer, the film list and the release notes.
+- [Sponsor & buyer one-pager (web)](https://yousofalali.github.io/jordan-at-night/one-pager.html): what is in the box, four ways to license, proof, terms and contact.
+- [Sponsor & buyer one-pager (PDF)](https://yousofalali.github.io/jordan-at-night/Jordan-at-Night-Sponsor-One-Pager.pdf): the same brief as a one-page A4 PDF.
+
+## Data and documentation
+
+- [Film list (CSV)](https://yousofalali.github.io/jordan-at-night/data/films.csv) and [film list (JSON)](https://yousofalali.github.io/jordan-at-night/data/films.json): 78 films with town, coordinates, SHA-256 of master, preview and poster, and source credits.
+- [ONE-PAGER.md](https://yousofalali.github.io/jordan-at-night/ONE-PAGER.md), [README.md](https://yousofalali.github.io/jordan-at-night/README.md), [CREDITS.md](https://yousofalali.github.io/jordan-at-night/CREDITS.md), [VERIFICATION.md](https://yousofalali.github.io/jordan-at-night/VERIFICATION.md) and [LICENSE](https://yousofalali.github.io/jordan-at-night/LICENSE).
+- [Repository](https://github.com/Yousofalali/jordan-at-night) on GitHub.
+
+## Verified numbers
+
+- 78 / 78 films present; 1080 × 1920, 60 fps, H.264/AAC, 23.7–24.7 s masters in the production archive.
+- 78 web previews (540 × 960, 30 fps) and 78 posters in the repository.
+- Trailer: 34.6 s; 1080p30 and 720p30 web encodes.
+- 1,261 place names on the map; 78 of them have a finished film.
+- Snapshot 27 December 2026. Counts and byte totals are verified from `data/films.json`; the README lists the evidence.
+
+## How to read it
+
+- Every card links directly to its preview, even without JavaScript. In the browser you can search in English or Arabic, sort, and deep-link a film with `#film=<slug>` (for example `https://yousofalali.github.io/jordan-at-night/#film=amman`).
+- Licensing of the films, posters, trailer, music and texts is by written agreement. Site code is MIT.
+- Contact: press@steadywrk.app.
+
+## Related SteadyWrk surfaces
+
+- [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
+- [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) — the sibling Jordan data showcase.
